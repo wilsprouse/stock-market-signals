@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-market-signals"
+version = "0.1.0"
+description = "Dependency-free technical indicators for stock market equities"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["stocks", "technical-analysis", "indicators", "finance"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/wilsprouse/stock-market-signals"
+Issues   = "https://github.com/wilsprouse/stock-market-signals/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
