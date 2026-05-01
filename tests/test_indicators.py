@@ -1,8 +1,8 @@
-"""Tests for stock_market_signals.indicators."""
+"""Tests for technical_indicators.indicators."""
 
 import unittest
 
-from stock_market_signals import simple_moving_average
+from technical_indicators import simple_moving_average
 
 
 class TestSimpleMovingAverage(unittest.TestCase):

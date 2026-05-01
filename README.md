@@ -1,4 +1,4 @@
-# stock-market-signals
+# technical-indicators
 
 A **dependency-free** Python library of technical indicators for stock market equities.  
 The only requirements are Python's built-in modules — no `pip install` beyond the library itself.
@@ -46,8 +46,8 @@ This creates two files inside the `dist/` directory:
 
 ```
 dist/
-├── stock_market_signals-0.1.0-py3-none-any.whl   # wheel (preferred)
-└── stock_market_signals-0.1.0.tar.gz              # source distribution
+├── technical_indicators-0.1.0-py3-none-any.whl   # wheel (preferred)
+└── technical_indicators-0.1.0.tar.gz              # source distribution
 ```
 
 ---
@@ -59,7 +59,7 @@ dist/
 Copy the `.whl` file into your other project (or reference it by its full path) and run:
 
 ```bash
-pip install /path/to/stock_market_signals-0.1.0-py3-none-any.whl
+pip install /path/to/technical_indicators-0.1.0-py3-none-any.whl
 ```
 
 ### Option 2 — install from the source directory
@@ -68,13 +68,13 @@ If both projects live on the same machine you can install in *editable* mode so
 that any changes to `stock-market-signals` are immediately reflected:
 
 ```bash
-pip install -e /path/to/stock-market-signals/
+pip install -e /path/to/technical-indicators/
 ```
 
 ### Option 3 — install directly from GitHub
 
 ```bash
-pip install git+https://github.com/wilsprouse/stock-market-signals.git
+pip install git+https://github.com/wilsprouse/technical-indicators.git
 ```
 
 ---
@@ -82,7 +82,7 @@ pip install git+https://github.com/wilsprouse/stock-market-signals.git
 ## Usage
 
 ```python
-from stock_market_signals import simple_moving_average
+from technical_indicators import simple_moving_average
 
 # Daily closing prices (oldest → newest)
 prices = [10, 11, 12, 13, 14, 15, 16]
@@ -128,12 +128,12 @@ pytest tests/ -v
 ## Project Layout
 
 ```
-stock-market-signals/
+technical-indicators/
 ├── pyproject.toml                        # build & project metadata
 ├── LICENSE
 ├── README.md
 ├── src/
-│   └── stock_market_signals/
+│   └── technical_indicators/
 │       ├── __init__.py                   # public API
 │       └── indicators.py                 # indicator implementations
 └── tests/
